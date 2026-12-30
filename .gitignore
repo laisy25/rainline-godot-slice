@@ -1,0 +1,7 @@
+.godot/
+*.log
+tests/last_run.txt
+tests/run_output.log
+tests/probe.gd
+.DS_Store
+Thumbs.db
